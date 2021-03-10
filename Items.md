@@ -11,6 +11,7 @@ If a villager with the Librarian profession approaches it, he will study it and 
 
 ***
 
+
 ## ![](https://i.imgur.com/b71Rrl2.png) Teleportation Potion
 
 **Obtaining**:  
@@ -28,6 +29,7 @@ _The potion can be used from the Overworld, the Nether, and the End._
 
 ***
 
+
 ## ![](https://i.imgur.com/0HqMxkQ.png) Memorial Excerpt
 
 **Obtaining**:
@@ -40,6 +42,7 @@ The Memorial Excerpt defines a teleportation area for the player using it only. 
 
 ***
 
+
 ## ![](https://i.imgur.com/lc5F9U1.png) Rain Dissipater
 
 **Obtaining**:  
@@ -51,13 +54,16 @@ Detonating it will emit a wave to dissipate the clouds when it rains, in order t
 
 ***
 
+
 ## ![](https://i.imgur.com/0RQWaDd.png) Springs Boots
 
 ***
 
+
 ## ![](https://i.imgur.com/JoGc49X.png) Magnet Hook
 
 ***
+
 
 ## ![](https://i.imgur.com/x47VFyy.png) Ancient Tablet
 
