@@ -11,9 +11,9 @@ This civilization with advanced mechanical technologies will offer you a glimpse
 This structure is composed of three part : The factory at the surface, the underground galleries, and the underground excavation area.
 As you progress, those sections are becoming more difficult.
 
-Being favorable to blizzards, warriors and workers of this cold region had to invent an object to resist the violent weather. At the top of the central tower, you will find one of his inventions: the Rain Dissiper, which is a projectile that will allow you, if shot towards the sky on a rainy day, to clean the surrounding clouds in order to bring back the good weather.
+Being favorable to blizzards, warriors and workers of this cold region had to invent an object to resist the violent weather. At the top of the central tower, you will find one of his inventions: the [Rain Dissipater](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-rain-dissipater), which is a projectile that will allow you, if shot towards the sky on a rainy day, to clean the surrounding clouds in order to bring back the good weather.
 
-Deep in the land, you will also discover Springs Boots allowing you to jump more easily between the different scaffolding, quarries, as well as the unevenness that the caves offer us.
+Deep in the land, you will also discover [Springs Boots](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-springs-boots) allowing you to jump more easily between the different scaffolding, quarries, as well as the unevenness that the caves offer us.
 
 If you are reckless enough to eradicate these undead, even in their largest excavation area, you may come face to face with a specimen still preserved by the regional cold.
 
