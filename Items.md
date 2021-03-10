@@ -115,7 +115,7 @@ The Magnet hook will fail its retraction if it does not find a block strong enou
 Can be found in a [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).
 
 **Functioning**:  
-The item can be used to apply the bewitchment it contains to a suitable item, thanks to an Ancient Altar (see the bewitchment page for more information). 
+The item can be used to apply the bewitchment it contains to a suitable item, thanks to an Ancient Altar (_see the_ [Bewitchment](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Bewitchment) _page for more information_). 
 
 The Ancient Tablets are available in different versions:
 
