@@ -1,4 +1,17 @@
 # Items
+
+## Summary
+
+[Alchemist Registry](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-alchemist-registry)  
+[Teleportation Potion](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-teleportation-potion)  
+[Memorial Excerpt](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-memorial-excerpt)  
+[Rain Dissipater](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-rain-dissipater)  
+[Springs Boots](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-springs-boots)  
+[Magnet Hook](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-magnet-hook)  
+[Ancient Tablet](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet)
+
+⠀  
+***
 ⠀  
 
 ## ![](https://i.imgur.com/w19Hjf9.png) Alchemist Registry
