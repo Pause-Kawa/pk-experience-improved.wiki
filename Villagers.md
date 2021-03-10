@@ -1,8 +1,6 @@
 # Villagers
 
-![](https://i.imgur.com/rGxfsIB.png)
-
-## Alchemist Master
+![](https://i.imgur.com/rGxfsIB.png) ## Alchemist Master
 
 This villager, formerly a bookseller, seems to be interested in teleportation methods. His former profession apparently gave him the necessary knowledge to decipher this old grimoire...
 
