@@ -7,6 +7,7 @@
 They are distinct from the regular Enchantments, which means that an item benefiting from the effects of bewitchments may be deprived of its Enchantments with a Grindstone, but will not lose its Bewitchments.
 Nevertheless, an item without Enchantment that get a Bewitchment will no longer be able to be enchanted with a Enchanting Table, but will still be able to benefit from the books of Enchantment through an anvil.
 ⠀  
+⠀  
 
 ## Applying Bewitchments
 
@@ -21,6 +22,7 @@ They have three factors to respect to be applied, otherwise it will fail:
 * The player must be at or above 40.
 
 When these conditions are met, the player will have to activate the Ancient Altar by pressing the button above it. The spell will then be applied to the item, the Ancient Tablet will be absorbed in the process, and 10 levels will be deducted to the player.
+⠀  
 ⠀  
 
 ## List of Bewitchments 
