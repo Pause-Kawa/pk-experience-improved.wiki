@@ -14,6 +14,8 @@ Nevertheless, an item without Enchantment that get a Bewitchment will no longer 
 ![](https://i.imgur.com/BKg3mT9.jpg)  
 _An Ancient Altar in the treasure room of a Higuru Temple._
 
+Right-click the center block of the Ancient Altar to open its inventory.
+
 Bewitchments can be applied by combining an [Ancient Tablet](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet) and a suitable item in an Ancient Altar, present in the [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).
 They have three factors to respect to be applied, otherwise it will fail:
 
