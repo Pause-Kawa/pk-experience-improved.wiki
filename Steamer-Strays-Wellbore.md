@@ -26,24 +26,24 @@ The Steamer Strays came from a technologically advanced ancient civilization. Th
 ![](https://i.imgur.com/Tmrvxop.png)
 
 ### Steamer Stray Worker  
-Health : 20  
-Base damage : 1  
-Weapons : Iron Shovel / Iron Pickaxe  
+**Health**: 20❤️  
+**Base damage**: 1⚔️  
+**Weapons**: Iron Shovel / Iron Pickaxe  
 
 ***
 
 ![](https://i.imgur.com/91zxvGL.png)
 
 ### Steamer Stray Soldier  
-Health : 26  
-Base damage : 2  
-Weapons : Iron Axe / Bow  
+**Health**: 26❤️  
+**Base damage**: 2⚔️  
+**Weapons**: Iron Axe / Bow  
 
 ***
 
 ![](https://i.imgur.com/4g1f1Fj.png)
 
 ### Zombified Steamerworker   
-Health : 20  
-Base damage : 1  
-Weapons : -  
+**Health**: 20❤️  
+**Base damage**: 1⚔️   
+**Weapons**: -  
