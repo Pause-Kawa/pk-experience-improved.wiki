@@ -8,7 +8,7 @@ Those temples are considered endgame. They are closed by massive gates that will
 
 When you enter the Temple area (even in the surface), you will get a curse which prevents you to put or break any block. Once inside, The two possible outcomes are beating the guardians in the lower basement, or death. 
 
-Once traps avoided all your ennemies destroyed until the lower basement, you'll open the last door leading to the Ancient Altar, allowing you to benefit from the mechanic of bewitchment thanks to the Ancient Tablets that you were able to acquire during your journey. The curse will also be lifted and the blocks become breakable (except the Ancient Altar). 
+Once traps avoided all your ennemies destroyed until the lower basement, you'll open the last door leading to the Ancient Altar, allowing you to benefit from the mechanic of [Bewitchment](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Bewitchment) thanks to the [Ancient Tablets](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet) that you were able to acquire during your journey. The curse will also be lifted and the blocks become breakable (except the Ancient Altar). 
 
 Higuru Temple contains some secret treasures to discover, don't hesitate to take your time and to take a look at each corner.
 
