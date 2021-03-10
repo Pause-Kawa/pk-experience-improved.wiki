@@ -13,9 +13,9 @@ Bring a Librarian closer to a Lectern containing an [Alchemist Registry](https:/
 
 | Buy                        |                    | Offers                   |
 |----------------------------|--------------------|--------------------------|
-| 4 x Emerald                | 1 x Golden Carrot  | 1 x Teleportation Potion |
-| 2 x Emerald                | 5 x Chorus Fruit   | 1 x Teleportation Potion |
-| 1 x Emerald                | 1 x Paper          | 1 x Memorial Excerpt     |
+| 4 x Emerald                | 1 x Golden Carrot  | 1 x [Teleportation Potion](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-teleportation-potion) |
+| 2 x Emerald                | 5 x Chorus Fruit   | 1 x [Teleportation Potion](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-teleportation-potion) |
+| 1 x Emerald                | 1 x Paper          | 1 x [Memorial Excerpt](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-memorial-excerpt)     |
 
 ⠀  
 ***
@@ -40,4 +40,4 @@ By curing a [Zombified Steamerworker](https://github.com/Pause-Kawa/pk-experienc
 | 4 x Emerald                |                       | 1 x Dispenser            |
 | 1 x Emerald                |                       | 1 x Repeater             |
 | 2 x Emerald                |                       | 1 x Comparator           |
-| 1 x Lodestone              | 1 x Fungus on a Stick | 1 x Magnet Hook          |
+| 1 x Lodestone              | 1 x Fungus on a Stick | 1 x [Magnet Hook](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-magnet-hook)          |
