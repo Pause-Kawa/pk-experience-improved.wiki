@@ -2,6 +2,8 @@
 
 ## ![](https://i.imgur.com/w19Hjf9.png) Alchemist Registry
 
+**Obtaining**: Can be found in a [Swamp Mansory](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Swamp-Mansory).
+
 ***
 
 ## ![](https://i.imgur.com/b71Rrl2.png) Teleportation Potion
