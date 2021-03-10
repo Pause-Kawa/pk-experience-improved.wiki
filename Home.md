@@ -16,9 +16,9 @@ Snowy Tundra: [Steamer Strays Wellbore](https://github.com/Pause-Kawa/pk-experie
 
 # Mobs
 
-[Higuru Skeletons](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple#mobs)
-[Steamer Strays Wellbore](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Steamer-Strays-Wellbore#mobs)
-[Villagers](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers)
+[Higuru Skeletons](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple#mobs)  
+[Steamer Strays Wellbore](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Steamer-Strays-Wellbore#mobs)  
+[Villagers](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers)  
 
 # Mechanics
 
