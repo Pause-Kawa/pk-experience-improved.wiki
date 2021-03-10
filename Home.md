@@ -1,6 +1,6 @@
 # Generation
 
-Jungle: [https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple](Higuru Temple)  
+[Higuru Jungle Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple)  
 Swamp: Swamp Mansory  
 Snowy Tundra: Steamer Strays Wellbore  
 
