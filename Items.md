@@ -21,7 +21,7 @@ Can be found in a [Swamp Mansory](https://github.com/Pause-Kawa/pk-experience-im
 
 **Functioning**:  
 This book can be placed on a **lectern**. As soon as it is placed on one, it will emit particles similar to those of the enchantment tables.
-If a villager with the Librarian profession approaches it, he will study it and then convert to Alchemist Master, appropriating the book in passing...
+If a villager with the Librarian profession approaches it, he will study it and then convert to [Alchemist Master](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#alchemist-master), appropriating the book in passing...
 
 ⠀  
 ***
@@ -30,7 +30,7 @@ If a villager with the Librarian profession approaches it, he will study it and 
 ## ![](https://i.imgur.com/b71Rrl2.png) Teleportation Potion
 
 **Obtaining**:  
-This item can be purchased from an Alchemist Master under two different offers :
+This item can be purchased from an [Alchemist Master](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#alchemist-master) under two different offers :
 * 4 x Emerald and 1 x Golden Carrot
 * 2 x Emerald and 5 x Chorus Fruits 
 
@@ -49,7 +49,7 @@ _The potion can be used from the Overworld, the Nether, and the End._
 ## ![](https://i.imgur.com/0HqMxkQ.png) Memorial Excerpt
 
 **Obtaining**:  
-This item can be purchased from an Alchemist Master for 36 x Emerald and 1 x Paper.
+This item can be purchased from an [Alchemist Master](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#alchemist-master) for 36 x Emerald and 1 x Paper.
 
 **Functioning**:  
 The player must throw the Memorial Excerpt (Drop key) at a desired location. After a few seconds, the Memorial Excerpt will soak up the memory of the area. The player will then be able to teleport there as he likes by consuming a [Teleportation Potion](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-teleportation-potion).
@@ -95,7 +95,7 @@ This complex mechanism was set up for two reasons:
 ## ![](https://i.imgur.com/JoGc49X.png) Magnet Hook
 
 **Obtaining**:  
-This item can be purchased from a Last Steamerworker for 1 x Lodestone and 1 x Warped Fungus on a Stick.
+This item can be purchased from a [Last Steamerworker](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#last-steamerworker) for 1 x Lodestone and 1 x Warped Fungus on a Stick.
 
 **Functioning**:  
 Equipped in the second hand, this item allows its user to hold onto the walls, targeting a block less than 16 blocks away, using the right click.
