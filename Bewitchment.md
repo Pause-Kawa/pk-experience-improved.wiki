@@ -19,7 +19,7 @@ They have three factors to respect to be applied, otherwise it will fail:
 
 * The Ancient Altar must contain only one Ancient Tablet as well as the item to bewitch. The presence of any other item, or the superposition of several Tablets, will cause the bewitchment to fail.
 * The item we are trying to bewitch must be compatible with the bewitchment of the Ancient Tablet (_see the [list of bewitchments](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Bewitchment#list-of-bewitchments)_).
-* The player must be at or above 40.
+* The player must have 40 or more levels.
 
 When these conditions are met, the player will have to activate the Ancient Altar by pressing the button above it. The spell will then be applied to the item, the Ancient Tablet will be absorbed in the process, and 10 levels will be deducted to the player.
 ⠀  
