@@ -20,15 +20,10 @@ Higuru Temple contains some secret treasures to discover, don't hesitate to take
 The Higuru Skeletons are creatures that inhabit the Higuru Temples. They seem to come from an ancient civilization living in the jungle, mastering an aspect of witchcraft proper to their customs.
 
 ### Higuru Skeleton 
-**Health**: 40❤️ 
-**Base damage**: 7⚔️ 
-**Weapons**: Bow / Stone Axe
+**Health**: 40❤️**Base damage**: 7⚔️**Weapons**: Bow / Stone Axe
 
 ### Higuru Guardian : 
-**Health**: 80❤️
-**Base damage**: 7⚔️
-**Weapons**: Bow / Golden Axe
-**Behavior**: Les Higuru Guardians manipulent tout aussi bien l’arc que la hache, leur permettant de changer d’arme à leur guise selon la distance qui les séparent de leurs adversaires.
+**Health**: 80❤️**Base damage**: 7⚔️**Weapons**: Bow / Golden Axe**Behavior**: Les Higuru Guardians manipulent tout aussi bien l’arc que la hache, leur permettant de changer d’arme à leur guise selon la distance qui les séparent de leurs adversaires.
 
 
 
