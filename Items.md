@@ -35,7 +35,7 @@ _The potion can be used from the Overworld, the Nether, and the End._
 
 ## ![](https://i.imgur.com/0HqMxkQ.png) Memorial Excerpt
 
-**Obtaining**:
+**Obtaining**:  
 This item can be purchased from an Alchemist Master for 36 x Emerald and 1 x Paper.
 
 **Functioning**:  
@@ -62,11 +62,35 @@ Detonating it will emit a wave to dissipate the clouds when it rains, in order t
 
 ## ![](https://i.imgur.com/0RQWaDd.png) Springs Boots
 
+**Obtaining**:  
+Can be found in a [Steamer Strays Wellbore](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Steamer-Strays-Wellbore).
+
+**Functioning**:  
+The boots have a very special mechanism: once equipped, they will allow the player who wears them, if he wants, to bounce higher during his jumps. 
+To do this, we will have to practice following a very special movement:
+* During a jump, the player will have to put himself in "Sneak" state before landing.
+* Once landed in the "Sneak" state, the player will have a short time to release the "Sneak" key and perform a new jump. This way, its extension on the spring boots will allow it to make a jump higher (3 blocks).
+* If the player repeats this operation in a row or more, the following jumps will be even higher (4 blocks).
+
+This complex mechanism was set up for two reasons:
+* Bring to this mechanics the need for a little experimentation.
+* Allow the player to continue to make normal jumps when desired, without having to pull off the boots.
 ⠀  
 ***
 ⠀  
 
 ## ![](https://i.imgur.com/JoGc49X.png) Magnet Hook
+
+**Obtaining**:  
+This item can be purchased from a Last Steamerworker for 1 x Lodestone and 1 x Warped Fungus on a Stick.
+
+**Functioning**:  
+Equipped in the second hand, this item allows its user to hold onto the walls, targeting a block less than 16 blocks away, using the right click.
+Once hung, the player will be able to use the "Sneak" key to detach.
+
+The Magnet hook can be activated only every two seconds, following a small audible indication.
+
+The Magnet hook will fail its retraction if it does not find a block strong enough in its path (up to 16 blocks) or if the walls surrounding its hook point are too narrow to allow the player to get in.
 
 ⠀  
 ***
@@ -74,5 +98,19 @@ Detonating it will emit a wave to dissipate the clouds when it rains, in order t
 
 ## ![](https://i.imgur.com/x47VFyy.png) Ancient Tablet
 
+**Obtaining**:  
+Can be found in a [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).
 
+**Functioning**:  
+The item can be used to apply the bewitchment it contains to a suitable item, thanks to an Ancient Altar (see the bewitchment page for more information). 
 
+The Ancient Tablets are available in different versions:
+
+| Name                       | Bewitchment        | Appearance Rate |
+|----------------------------|--------------------|-----------------|
+| Faithful Ancient Tablet    | Faithfulness       | 15              |
+| Savage Ancient Tablet      | Savagery           | 10              |
+| Impetuous Ancient Tablet   | Impetuosity        | 10              |
+| Safeguarded Ancient Tablet | Safeguard Instinct | 10              |
+| Robust Ancient Tablet      | Robustness         | 10              |
+| Wild Ancient Tablet        | Wild Cushioning    | 10              |
