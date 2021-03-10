@@ -10,7 +10,7 @@ This book can be placed on a **lectern**. As soon as it is placed on one, it wil
 If a villager with the Librarian profession approaches it, he will study it and then convert to Alchemist Master, appropriating the book in passing...
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/b71Rrl2.png) Teleportation Potion
 
@@ -28,7 +28,7 @@ If the player has no more teleportation point via a valid bed, or has never used
 _The potion can be used from the Overworld, the Nether, and the End._
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/0HqMxkQ.png) Memorial Excerpt
 
@@ -41,7 +41,7 @@ The player must throw the Memorial Excerpt (Drop key) at a desired location. Aft
 The Memorial Excerpt defines a teleportation area for the player using it only. Other players will also need to use a Memorial Excerpt independently to save their teleportation zone.
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/lc5F9U1.png) Rain Dissipater
 
@@ -53,17 +53,17 @@ The projectile which looks like an arrow can be fired from the bow. To be activa
 Detonating it will emit a wave to dissipate the clouds when it rains, in order to bring back the good weather.
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/0RQWaDd.png) Springs Boots
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/JoGc49X.png) Magnet Hook
 
 ***
-  
+⠀  
 
 ## ![](https://i.imgur.com/x47VFyy.png) Ancient Tablet
 
