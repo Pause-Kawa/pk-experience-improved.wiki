@@ -14,7 +14,7 @@ Higuru Temple contains some secret treasures to discover, don't hesitate to take
 
 # Mobs
 
-![](https://i.imgur.com/K4dF3sL.png)
+![](https://i.imgur.com/tSuFpXc.png)
 
 The Higuru Skeletons are creatures that inhabit the Higuru Temples. They seem to come from an ancient civilization living in the jungle, mastering an aspect of witchcraft proper to their customs.
 
