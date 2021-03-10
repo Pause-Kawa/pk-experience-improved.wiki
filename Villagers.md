@@ -1,6 +1,8 @@
 # Villagers
 
-## ![](https://i.imgur.com/rGxfsIB.png) Alchemist Master
+## Alchemist Master
+
+![](https://i.imgur.com/rGxfsIB.png) 
 
 This villager, formerly a bookseller, seems to be interested in teleportation methods. His former profession apparently gave him the necessary knowledge to decipher this old grimoire...
 
@@ -19,7 +21,23 @@ Bring a Librarian closer to a Lectern containing an [Alchemist Registry](https:/
 ***
 ⠀  
 
-![](https://i.imgur.com/nEz4lpB.png)
-
 ## Last Steamerworker
 
+![](https://i.imgur.com/nEz4lpB.png)
+
+Returning from a distant period, the latter will still surprise you with the technologies it offers. He seems to be interested more specifically in redstone and magnetic fields. Maybe you can do some good business with him.
+
+**How to find one**:  
+By curing a [Zombified Steamerworker](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Steamer-Strays-Wellbore#zombified-steamerworker)
+
+**Offers**:  
+
+| Buy                        |                       | Offers                   |
+|----------------------------|-----------------------|--------------------------|
+| 8 x Redstone Block         |                       | 1 x Emerald              |
+| 8 x Gold Ingots            |                       | 1 x Emerald              |
+| 4 x Emerald                |                       | 1 x Obsever              |
+| 4 x Emerald                |                       | 1 x Dispenser            |
+| 1 x Emerald                |                       | 1 x Repeater             |
+| 2 x Emerald                |                       | 1 x Comparator           |
+| 1 x Lodestone              | 1 x Fungus on a Stick | 1 x Magnet Hook          |
