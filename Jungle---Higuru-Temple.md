@@ -32,6 +32,6 @@ The Higuru Skeletons are creatures that inhabit the Higuru Temples. They seem to
 **Health**: 80❤️  
 **Base damage**: 7⚔️  
 **Weapons**: Bow / Golden Axe  
-**Behavior**: Les Higuru Guardians manipulent tout aussi bien l’arc que la hache, leur permettant de changer d’arme à leur guise selon la distance qui les séparent de leurs adversaires.
+**Behavior**: The Higuru Guardians manipulate both the bow and the axe, allowing them to change weapons as they see fit depending on the distance between them and their opponents.
 
 
