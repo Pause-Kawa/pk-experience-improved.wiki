@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/87P1463.jpg)
 
-# Functioning
+## Functioning
 
 Those temples are considered endgame. They are closed by massive gates that will only open only facing the most daring heroes, who have already defeated a Wither at least once. _In multiplayer, beating the Wither once with any player will allow everyone to access Higuru Temples._
 
@@ -12,11 +12,24 @@ Once traps avoided all your ennemies destroyed until the lower basement, you'll 
 
 Higuru Temple contains some secret treasures to discover, don't hesitate to take your time and to take a look at each corner.
 
-# Mobs
+
+## Mobs
 
 ![](https://i.imgur.com/tSuFpXc.png)
 
 The Higuru Skeletons are creatures that inhabit the Higuru Temples. They seem to come from an ancient civilization living in the jungle, mastering an aspect of witchcraft proper to their customs.
+
+### Higuru Skeleton :
+**Health**: 40
+**Base damage**: 7
+**Weapons**: Bow / Stone Axe
+
+### Higuru Guardian : 
+**Health**: 80
+**Base damage**: 7
+**Weapons**: Bow / Golden Axe 
+**Behavior**: Les Higuru Guardians manipulent tout aussi bien l’arc que la hache, leur permettant de changer d’arme à leur guise selon la distance qui les séparent de leurs adversaires.
+
 
 
 
