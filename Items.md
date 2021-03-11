@@ -85,7 +85,9 @@ To do this, we will have to practice following a very special movement:
 * Once landed in the "Sneak" state, the player will have a short time to release the "Sneak" key and perform a new jump. This way, its extension on the spring boots will allow it to make a jump higher (3 blocks).
 * If the player repeats this operation in a row or more, the following jumps will be even higher (4 blocks).
 
+⠀  
 ![Springs Boots Use Sheme](https://i.imgur.com/mzReg4N.png)
+⠀  
 
 This complex mechanism was set up for two reasons:
 * Bring to this mechanics the need for a little experimentation.
