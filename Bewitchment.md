@@ -39,7 +39,7 @@ When these conditions are met, the player will have to activate the Ancient Alta
 
 ### ![](https://i.imgur.com/x47VFyy.png) Savagery 
 
-**Effect**: A bewitched pickaxe with Savagery will allow its user to break the rock in its path with such power that the ores will detach directly from it. Instead of the usual ore block, gold ores will drop gold nuggets, and iron ores will drop iron nuggets.
+**Effect**: A bewitched pickaxe with Savagery will allow its user to break the rock in its path with such power that the ores will detach directly from it. Instead of the usual ore block, Gold Ores will drop Gold Buggets, Iron Ores will drop Iron Nuggets, and Ancient Debris will drop Netherite Scrap.
 The pick also benefits from 2 additional base damage.
 
 **Appliable items**: Pickaxes
@@ -48,7 +48,7 @@ The pick also benefits from 2 additional base damage.
 
 **Synergies**:
 * With the Fortune enchantment : gold and iron ores will drop 1 to 2 more nuggets per level. _(base 9 + (1 or 2) * level)_
-* With the Fortune III enchantment : ancient debris will have a 10% chance of giving an extra Netherite Scrap.
+* With the Fortune III enchantment : Ancient Debris will have a 10% chance of giving an extra Netherite Scrap.
 
 ***
 
