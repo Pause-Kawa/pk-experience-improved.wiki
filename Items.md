@@ -110,6 +110,7 @@ The Magnet hook can be activated only every two seconds, following a small audib
 
 The Magnet hook will fail its retraction if it does not find a block strong enough in its path (up to 16 blocks) or if the walls surrounding its hook point are too narrow to allow the player to get in.
 
+⠀  
 ![](https://i.imgur.com/Uq6UOmO.png)
 
 ⠀  
