@@ -92,6 +92,7 @@ To do this, we will have to practice following a very special movement:
 This complex mechanism was set up for two reasons:
 * Bring to this mechanics the need for a little experimentation.
 * Allow the player to continue to make normal jumps when desired, without having to pull off the boots.
+
 ⠀  
 ***
 ⠀  
