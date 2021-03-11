@@ -62,7 +62,7 @@ The pickaxe also benefits from 2 additional base damage.
 
 ### ![](https://i.imgur.com/x47VFyy.png) Safeguard Instinct
 
-**Effect**: When the wearer reaches 6 life points (3 x ❤️) or less, the armor grants its wearer a Resistance and Swiftness effect for 10 seconds. The effect will only be reactivable after one minute.
+**Effect**: When the wearer reaches 6 health points (3 x ❤️) or less, the armor grants its wearer a Resistance and Speed effect for 10 seconds. The effect will only be reactivable after one minute.
 
 **Appliable items**: Chestplates
 
