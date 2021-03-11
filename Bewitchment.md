@@ -5,7 +5,7 @@
 **Bewitchment** is a new method to apply specific effects on items.
 
 They are distinct from the regular Enchantments, which means that an item benefiting from the effects of bewitchments may be deprived of its Enchantments with a Grindstone, but will not lose its Bewitchments.
-Nevertheless, an item without Enchantment that get a Bewitchment will no longer be able to be enchanted with a Enchanting Table, but will still be able to benefit from the books of Enchantment through an anvil.
+Nevertheless, an item without Enchantment that get a Bewitchment will no longer be able to be enchanted with an Enchanting Table, but will still be able to benefit from the books of Enchantment through an anvil.
 ⠀  
 ⠀  
 
@@ -31,7 +31,7 @@ When these conditions are met, the player will have to activate the Ancient Alta
 
 ### ![](https://i.imgur.com/x47VFyy.png) Faithfullness
 
-**Effect**: When the player dies, the player automatically retrieves items benefiting from this spell when it reappears. This works just as well if the player dies in lava or void.
+**Effect**: When the player dies, the player automatically retrieves items benefiting from this bewitchment when it respawns. This works just as well if the player dies in lava or void.
 
 **Appliable items**: Pickaxes / Shovels / Axes / Swords / Hoes / Fishing Rod / Bow / Crossbow / Trident / Boots / Leggings / Chestplates / Helmets / Elytra
 
@@ -54,7 +54,7 @@ The pickaxe also benefits from 2 additional base damage.
 
 ### ![](https://i.imgur.com/x47VFyy.png) Impetuosity
 
-**Effect**: When the player kill a mob/player, his rage to fight increases, granting his user +1 additional damage, cumulable up to a bonus of +3 damages, for 10 seconds after the last killed mob. When the player is under the influence of impetuosity, the player will emit particles.
+**Effect**: When the player kill a mob/player, his rage to fight increases, granting his user +1 additional damage, cumulable up to a bonus of +3 damages, for 10 seconds after the last mob kill. When the player is under the influence of impetuosity, the player will emit particles.
 
 **Appliable items**: Swords / Axes
 
@@ -79,6 +79,6 @@ Their speed is multiplied by 1.5 and their base damage increases by 0.5.
 
 ### ![](https://i.imgur.com/x47VFyy.png) Wild Cushioning
 
-**Effect**: The speed of the player wearing boots enjoying the Wild Cushioning spell is faster when sprinting (by 20%).
+**Effect**: The speed of the player wearing boots having the Wild Cushioning bewitchment is faster when sprinting (by 20%).
 
 **Appliable items**: Boots
