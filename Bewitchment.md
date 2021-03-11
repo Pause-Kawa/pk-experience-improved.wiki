@@ -47,8 +47,8 @@ The pick also benefits from 2 additional base damage.
 **Incompatible with**: Silk Touch
 
 **Synergies**:
-* With the Fortune enchantment : gold and iron ores will drop 1 to 2 more nuggets per level. (base 9 + (1 or 2) * level)
-* With the Fortune III enchantment : the old debris will have a 10% chance of giving an extra Netherite Scrap.
+* With the Fortune enchantment : gold and iron ores will drop 1 to 2 more nuggets per level. _(base 9 + (1 or 2) * level)_
+* With the Fortune III enchantment : ancient debris will have a 10% chance of giving an extra Netherite Scrap.
 
 ***
 
