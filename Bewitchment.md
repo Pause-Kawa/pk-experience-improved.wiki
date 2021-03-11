@@ -40,7 +40,7 @@ When these conditions are met, the player will have to activate the Ancient Alta
 ### ![](https://i.imgur.com/x47VFyy.png) Savagery 
 
 **Effect**: A bewitched pickaxe with Savagery will allow its user to break the rock in its path with such power that the ores will detach directly from it. Instead of the usual ore block, Gold Ores will drop Gold Buggets, Iron Ores will drop Iron Nuggets, and Ancient Debris will drop Netherite Scrap.
-The pick also benefits from 2 additional base damage.
+The pickaxe also benefits from 2 additional base damage.
 
 **Appliable items**: Pickaxes
 
