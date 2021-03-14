@@ -35,7 +35,7 @@ This item can be purchased from an [Alchemist Master](https://github.com/Pause-K
 * 2 x Emerald and 5 x Chorus Fruits 
 
 **Functioning**:  
-When a player consumes a teleportation potion, it will be teleported to the last place it remembers. The teleportation point will be defined:
+When a player consumes a teleportation potion, he will be teleported to the last place it remembers. The teleportation point will be defined:
 * To a position defined through the use of a [Memorial Excerpt](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-memorial-excerpt)
 * By the player’s bed (if not removed in the meantime, and if he has never used Memorial Excerpt before)
 
