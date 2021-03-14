@@ -114,7 +114,7 @@ The Magnet hook will fail its retraction if it does not find a block strong enou
 ![](https://i.imgur.com/Uq6UOmO.png)
 
 ⠀  
-The Magnet hook also allows the player to climb over the block he is hanging on. To do so, you'll need to face a bit above the desired block before landing (pressing "Sneak"). The player, instead of being dropped, will climb on the block. _If you don't want to climb any block when releasing the latch point, you just need to look elsewhere or downward. _
+The Magnet hook also allows the player to climb over the block he is hanging on. To do so, you'll need to face a bit above the desired block before landing (pressing "Sneak"). The player, instead of being dropped, will climb on the block. _If you don't want to climb any block when releasing the latch point, you just need to look elsewhere or downward._
 
 ⠀  
 ![](https://i.imgur.com/s3IdmS0.png)
