@@ -121,7 +121,7 @@ The Magnet hook also allows the player to climb over the block he is hanging on.
 
     
 **Some cautions to have while using the Magnet hook :**
-* If all blocks around the latch point is destroyed, the hook won't have any block to retain it anymore, and the player will be dropped.
+* If all blocks around the latch point are destroyed, the hook won't have any block to retain it anymore, and the player will drop.
 * If the player disconnect and reconnect while he's hanging somewhere, he'll also be forced to land.
 
 ⠀  
