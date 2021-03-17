@@ -131,7 +131,7 @@ The Magnet hook also allows the player to climb over the block he is hanging on.
 ## ![](https://i.imgur.com/x47VFyy.png) Ancient Tablet
 
 **Obtaining**:  
-Can be found in a [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).
+Can be found in a [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).  
 Can be purchased from an [master librarian (jungle erudite)](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#librarian-master-jungle-erudite).
 
 **Functioning**:  
