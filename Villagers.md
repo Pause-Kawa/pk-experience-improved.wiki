@@ -51,4 +51,4 @@ By curing a [Zombified Steamerworker](https://github.com/Pause-Kawa/pk-experienc
 
 ![All villager librarian types](https://i.imgur.com/CRM4Cex.png)
 
-Villagers having the librarian profession and leveling to master in a Jungle biome (_including all variant and bamboo jungle_) get different offers : they're abstracly considered as "jungle erudite". Instead of selling a Name Tag as final offer, jungle erudites randomly sell two [Ancient Tablets](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet). They can respectively be bought against 1 x Name Tag and 1 x Totem of Undying.
+Villagers having the librarian profession and leveling to master in a Jungle biome (_including all variant and bamboo jungle_) get different offers : they're abstracly considered as "jungle erudite". Instead of selling a Name Tag as final offer, jungle erudites randomly sell two [Ancient Tablets](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet). They can respectively be bought for 1 x Name Tag and 1 x Totem of Undying.
