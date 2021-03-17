@@ -41,3 +41,12 @@ By curing a [Zombified Steamerworker](https://github.com/Pause-Kawa/pk-experienc
 | 1 x Emerald                |                       | 1 x Repeater             |
 | 2 x Emerald                |                       | 1 x Comparator           |
 | 1 x Lodestone              | 1 x Fungus on a Stick | 1 x [Magnet Hook](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-magnet-hook)          |
+
+
+⠀  
+***
+⠀  
+
+## Librarian (Master) (Jungle Erudite) 
+
+Villagers having the librarian profession and leveling to master in a Jungle biome (_including all variant and bamboo jungle_) get different offers : they're abstracly considered as "jungle erudite". Instead of selling a Name Tag as final offer, jungle erudites randomly sell two [Ancient Tablets](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Items#-ancient-tablet).
