@@ -132,6 +132,7 @@ The Magnet hook also allows the player to climb over the block he is hanging on.
 
 **Obtaining**:  
 Can be found in a [Higuru Temple](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Higuru-Temple).
+Can be purchased from an [master librarian (jungle erudite)](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Villagers#librarian-master-jungle-erudite).
 
 **Functioning**:  
 The item can be used to apply the bewitchment it contains to a suitable item, thanks to an Ancient Altar (_see the_ [Bewitchment](https://github.com/Pause-Kawa/pk-experience-improved/wiki/Bewitchment) _page for more information_). 
